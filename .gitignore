@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+.env
+
+# Editors & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Intermediate / fallback pipeline CSVs (production dataset is tracked)
+cleaned_marketing_data.csv
+cleaned_marketing_data_final.csv
+cleaned_marketing_data_final_patched.csv
+cleaned_marketing_data_production_sanitized.csv
+cleaned_marketing_data_production_v2.csv
